@@ -743,6 +743,15 @@ mark.hl:before{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:.08
   .rg-boke{background-position:72.73% 0}.rg-tsuk{background-position:72.73% 0}
   .rg-opt.o2{border-color:var(--yellow)}
 }
+
+/* WORK：SODA SPRINT と DRILL DIG の高さをそろえる（2026-12-20）
+   映像は枠（16:9）に収め、2枚を同じ高さに伸ばして、下の「どうやって遊ぶ？」の位置をそろえる */
+.wk-media{min-height:0;overflow:hidden}
+.wk-media video{position:absolute;inset:0}
+.works2{align-items:stretch}
+.wk.rog{align-self:start}
+.wk-body{flex:1;display:flex;flex-direction:column}
+.wk.soda .game-info,.wk.drill .game-info{margin-top:auto}
 </style>
 </head>
 <body>
